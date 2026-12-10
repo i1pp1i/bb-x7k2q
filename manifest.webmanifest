@@ -1,0 +1,17 @@
+{
+  "name": "Biplane Brawl",
+  "short_name": "Biplane Brawl",
+  "description": "Arcade biplane dogfights – bomb the enemy hangar, win the skies.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#0e1120",
+  "theme_color": "#0e1120",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
